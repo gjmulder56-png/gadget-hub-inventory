@@ -1,0 +1,6 @@
+product_id,product,category,cost_price,selling_price,opening_stock
+P01,Moto G Play,Phone,110,135,200
+P02,Samsung Galaxy A15,Phone,160,185,150
+P03,Google Pixel 8a,Phone,380,430,120
+P04,Anker Power Bank,Accessory,18,26,600
+P05,JBL Earbuds,Accessory,22,32,500
